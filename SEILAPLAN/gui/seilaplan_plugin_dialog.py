@@ -1031,6 +1031,7 @@ class SeilaplanPluginDialog(QDialog, FORM_CLASS):
                 f'<a href="{PROJECT_URL}">{PROJECT_URL}</a>'
             )
             msg = msg.replace("\n", "<br>")
+            imagePath = getAbsoluteImagePath("wsl_100.png")
 
         elif self.sender().objectName() == "infoRasterlayer":
             title = self.tr("Hoeheninformationen laden")
