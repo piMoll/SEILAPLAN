@@ -54,7 +54,7 @@ from SEILAPLAN.tools.height_source import AbstractHeightSource
 from SEILAPLAN.tools.output_geo import CH_CRS
 from SEILAPLAN.tools.survey import SurveyData
 from SEILAPLAN.utils.path_handler import path_exists_or_is_remote
-from SEILAPLAN.utils.plugin_utils import getAbsoluteIconPath
+from SEILAPLAN.utils.plugin_utils import getAbsoluteIconPath, getAbsoluteImagePath
 from SEILAPLAN.utils.qgis_utils import (
     addBackgroundMap,
     addLayerToQgis,
@@ -1023,7 +1023,7 @@ class SeilaplanPluginDialog(QDialog, FORM_CLASS):
     def onInfo(self):
         title = "info"
         msg = ""
-        imageName = None
+        imagePath = None
 
         if self.sender().objectName() == "buttonInfo":
             title = "SEILAPLAN Info"
@@ -1041,17 +1041,17 @@ class SeilaplanPluginDialog(QDialog, FORM_CLASS):
 
         elif self.sender().objectName() == "infoPointA":
             title = self.tr("Anfangspunkt")
-            imageName = "Anfangspunkt.png"
+            imagePath = getAbsoluteImagePath("Anfangspunkt.png", self.locale)
         elif self.sender().objectName() == "infoPointE":
             title = self.tr("Endpunkt")
-            imageName = "Endpunkt.png"
+            imagePath = getAbsoluteImagePath("Endpunkt.png", self.locale)
 
         elif self.sender().objectName() == "infoBodenabstand":
             title = self.tr("Erklaerungen zum Bodenabstand")
-            imageName = "Bodenabstand.png"
+            imagePath = getAbsoluteImagePath("Bodenabstand.png", self.locale)
         elif self.sender().objectName() == "infoStuetzen":
             title = self.tr("Erklaerungen zu den Zwischenstuetzen")
-            imageName = "Stuetzen.png"
+            imagePath = getAbsoluteImagePath("Stuetzen.png", self.locale)
 
         elif self.sender().objectName() == "infoQ":
             title = self.tr("Gesamtlast")
@@ -1082,16 +1082,10 @@ class SeilaplanPluginDialog(QDialog, FORM_CLASS):
             title = self.tr("Naechste Schritte")
             msg = self.tr("Erklaerungen Berechnungsbuttons")
 
-        if imageName:
-            # Show an info image
-            imgPath = os.path.join(self.homePath, "img", f"{self.locale}_{imageName}")
-            if not os.path.exists(imgPath):
-                imgPath = os.path.join(self.homePath, "img", f"en_{imageName}")
+        if imagePath:
             self.imgBox.setWindowTitle(title)
-            # Load image
-            myPixmap = QPixmap(str(imgPath))
-            self.imgBox.label.setPixmap(myPixmap)
-            self.imgBox.setLayout(self.imgBox.container)
+            self.imgBox.setLabelText(msg, "top")
+            self.imgBox.setImage(str(imagePath))
             self.imgBox.show()
         else:
             # Show a simple MessageBox with an info text

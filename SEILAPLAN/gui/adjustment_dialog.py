@@ -75,7 +75,7 @@ from SEILAPLAN.tools.output_report import (
 )
 from SEILAPLAN.tools.poles import Poles
 from SEILAPLAN.tools.profile import Profile
-from SEILAPLAN.utils.plugin_utils import getAbsoluteIconPath
+from SEILAPLAN.utils.plugin_utils import getAbsoluteIconPath, getAbsoluteImagePath
 from SEILAPLAN.utils.qgis_utils import addBackgroundMap, log
 
 # This loads the .ui file so that PyQt can populate the plugin with the
@@ -447,14 +447,14 @@ class AdjustmentDialog(QDialog, FORM_CLASS):
     def onInfo(self):
         title = "info"
         msg = ""
-        imageName = None
+        imagePath = None
         if self.sender().objectName() == "infoQ":
             title = self.tr("Gesamtlast")
             msg = self.tr("Erklaerung Gesamtlast")
-        if self.sender().objectName() == "infoSK":
+        elif self.sender().objectName() == "infoSK":
             title = self.tr("Tragseilspannkraft (Anfangspunkt)")
             msg = self.tr("Erklaerung Tragseilspannkraft (Anfangspunkt)")
-        if self.sender().objectName() == "infoSFT":
+        elif self.sender().objectName() == "infoSFT":
             title = self.tr("Sicherheitsfaktor Tragseil", "SeilaplanPluginDialog")
             msg = self.tr(
                 "Sicherheitsfaktor Tragseil Erklaerung",
@@ -465,7 +465,9 @@ class AdjustmentDialog(QDialog, FORM_CLASS):
             msg = self.tr("Erklaerung Vogelperspektive")
         elif self.sender().objectName() == "infoBirdViewCategory":
             title = self.tr("Stuetzenkategorie")
-            imageName = "Vogelperspektive_Kategorie.png"
+            imagePath = getAbsoluteImagePath(
+                "Vogelperspektive_Kategorie.png", self.locale
+            )
         elif self.sender().objectName() == "infoBirdViewPosition":
             title = self.tr("Stuetzenposition")
             msg = self.tr("Erklaerung Stuetzenposition")
@@ -479,18 +481,12 @@ class AdjustmentDialog(QDialog, FORM_CLASS):
                 title = desc["title"]
                 msg = desc["message"]
 
-        if imageName:
-            # Show an info image
-            imgPath = os.path.join(PLUGIN_DIR, "img", f"{self.locale}_{imageName}")
-            if not os.path.exists(imgPath):
-                imgPath = os.path.join(PLUGIN_DIR, "img", f"en_{imageName}")
+        if imagePath:
             self.imgBox.setWindowTitle(title)
-            # Load image
-            myPixmap = QPixmap(str(imgPath))
-            self.imgBox.label.setPixmap(myPixmap)
-            self.imgBox.setLayout(self.imgBox.container)
+            self.imgBox.setLabelText(msg, "top")
+            self.imgBox.setImage(str(imagePath))
             self.imgBox.show()
-        elif title and msg:
+        else:
             # Show a simple MessageBox with an info text
             QMessageBox.information(self, title, msg, QMessageBox.StandardButton.Ok)
 

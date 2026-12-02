@@ -49,3 +49,17 @@ def getAbsoluteIconPath(iconFileName: str):
     if not os.path.exists(absPath):
         return str(os.path.join(PLUGIN_DIR, "gui", "icons", "icon_red.png"))
     return str(absPath)
+
+
+def getAbsoluteImagePath(imageName: str, locale: str = ""):
+    if locale != "":
+        imgPath = os.path.join(PLUGIN_DIR, "img", f"{locale}_{imageName}")
+    else:
+        imgPath = os.path.join(PLUGIN_DIR, "img", imageName)
+
+    if os.path.exists(imgPath):
+        return imgPath
+
+    if locale != "":
+        return getAbsoluteImagePath(imageName, "en")
+    return None
