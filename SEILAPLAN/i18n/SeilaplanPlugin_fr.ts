@@ -1062,7 +1062,7 @@ câble chargé</translation>
     <message>
         <location filename="../gui/adjustmentDialog.py" line="503"/>
         <source>Das Seilsystem wird nicht angepasst.</source>
-        <translation>Le système de câble n'est pas réglé.</translation>
+        <translation>Le système de câble n&apos;est pas réglé.</translation>
     </message>
 </context>
 <context>
@@ -1696,7 +1696,7 @@ Veuillez adapter la saisie.</translation>
     <message>
         <location filename="../tools/configHandler_params.py" line="280"/>
         <source>Fuer das Bauelement Verankerung kann der minimale Bodenabstand nicht ab 0 m eingehalten werden.</source>
-        <translation>Pour l'élément de construction «Ancrage», la distance minimale par rapport au sol ne peut pas être respectée à partir de 0 m. Veuillez augmenter la valeur «Garde au sol: A respecter à partir de/jusqu&apos;à...», car cela rend impossible le calcul des lignes de câble.</translation>
+        <translation>Pour l&apos;élément de construction «Ancrage», la distance minimale par rapport au sol ne peut pas être respectée à partir de 0 m. Veuillez augmenter la valeur «Garde au sol: A respecter à partir de/jusqu&apos;à...», car cela rend impossible le calcul des lignes de câble.</translation>
     </message>
 </context>
 <context>
@@ -1978,7 +1978,7 @@ Veuillez adapter la saisie.</translation>
     <message>
         <location filename="../tools/configHandler_project.py" line="282"/>
         <source>Hoehendaten konnten nicht geladen werden.</source>
-        <translation>Les données d'altitude n'ont pas pu être chargées.</translation>
+        <translation>Les données d&apos;altitude n&apos;ont pas pu être chargées.</translation>
     </message>
     <message>
         <location filename="../tools/configHandler_project.py" line="282"/>
@@ -2447,7 +2447,7 @@ Stuetze Endmast</source>
     <message>
         <location filename="../gui/seilaplanDialog.ui" line="1772"/>
         <source>Parameter für die Optimierung</source>
-        <translation>Paramètres d'optimisation</translation>
+        <translation>Paramètres d&apos;optimisation</translation>
     </message>
 </context>
 <context>
@@ -2476,7 +2476,8 @@ Stuetze Endmast</source>
     <message>
         <location filename="../seilaplanPlugin.py" line="210"/>
         <source>Seilaplan benoetigt die Python Bibliothek scipy um Berechnungen durchzufuehren.</source>
-        <translation>La bibliothèque scipy n&apos;est pas installée. Seilaplan ne peut pas être exécuté. Vous êtes priés d&apos;installer la bibliothèque manquante et de redémarrer QGIS.</translation>
+        <translation>Seilaplan nécessite la bibliothèque Python SciPy pour effectuer des calculs. Si vous utilisez l&apos;installateur OSGeo4W, vous trouverez de plus amples informations dans le {}. 
+Vous pouvez également installer la version standalone de QGIS.</translation>
     </message>
     <message>
         <location filename="../seilaplanPlugin.py" line="213"/>
@@ -2618,7 +2619,7 @@ Les dates d&apos;altitude sont visualisées dans le SCR suisse &apos;LV95&apos; 
     <message>
         <location filename="../gui/seilaplanPluginDialog.py" line="922"/>
         <source>Infotext</source>
-        <translation>&lt;b>SEILAPLAN - Planification de la disposition de lignes de câble&lt;/b>
+        <translation>&lt;b&gt;SEILAPLAN - Planification de la disposition de lignes de câble&lt;/b&gt;
 
 SEILAPLAN calcule, sur la base d&apos;un modèle de terrain digital et des paramètres techniques entre des coordonnées de départ et de fin bien définies, la disposition optimale de la ligne de câble. Il seront déterminés la position et la hauteur des appuis intermédiaires ainsi que les paramètres les plus importants de la ligne de câble.
 

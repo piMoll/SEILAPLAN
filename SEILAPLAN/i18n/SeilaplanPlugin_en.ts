@@ -1053,7 +1053,7 @@ loaded skyline</translation>
     <message>
         <location filename="../gui/adjustmentDialog.py" line="503"/>
         <source>Das Seilsystem wird nicht angepasst.</source>
-        <translation>The cable system won't be changed.</translation>
+        <translation>The cable system won&apos;t be changed.</translation>
     </message>
 </context>
 <context>
@@ -1690,7 +1690,7 @@ Please change the input.</translation>
     <message>
         <location filename="../tools/configHandler_params.py" line="280"/>
         <source>Fuer das Bauelement Verankerung kann der minimale Bodenabstand nicht ab 0 m eingehalten werden.</source>
-        <translation>For the anchor, the minimum ground clearance cannot be maintained starting at 0 m. Please increase the value for "Ground clearance: to be respectect after/up to...," as the current setting prevents the cable line calculation from being performed.</translation>
+        <translation>For the anchor, the minimum ground clearance cannot be maintained starting at 0 m. Please increase the value for &quot;Ground clearance: to be respectect after/up to...,&quot; as the current setting prevents the cable line calculation from being performed.</translation>
     </message>
 </context>
 <context>
@@ -2470,7 +2470,8 @@ loaded (with/without a hold-down lug)</translation>
     <message>
         <location filename="../seilaplanPlugin.py" line="210"/>
         <source>Seilaplan benoetigt die Python Bibliothek scipy um Berechnungen durchzufuehren.</source>
-        <translation>Seilaplan depends on the python library scipy to execute its calculations. Please install the library manually on your system.</translation>
+        <translation>Seilaplan requires the Python library SciPy to perform calculations. If you are using the OSGeo4W installer, you can find further information in the {}.
+Alternatively, you can install the standalone version of QGIS.</translation>
     </message>
     <message>
         <location filename="../seilaplanPlugin.py" line="213"/>
@@ -2613,7 +2614,7 @@ The height data is displayed in the Swiss CRS &apos;LV95&apos; (EPSG:2056). To u
         <location filename="../gui/seilaplanPluginDialog.py" line="922"/>
         <source>Infotext</source>
         <translatorcomment>Internet</translatorcomment>
-        <translation>&lt;b>SEILAPLAN - Cable road layout planning&lt;/b>
+        <translation>&lt;b&gt;SEILAPLAN - Cable road layout planning&lt;/b&gt;
 
 Based on a digital terrain model and technical parameters between defined start and end coordinates, SEILAPLAN is calculating the optimal cable road layout. The position and the height of the supports as well as the most important parameters of the cable road are determined.
 
