@@ -2,13 +2,16 @@
 
 Languages: English | [Deutsch](CHANGELOG.de.md)
 
-## Unreleased
+## Version 3.9.0 (Dezember 2026)
 ### Fixes
 - Infographics are displayed in English instead of German if the language is not recognized
+- Fix a tensile force calculation error where the skyline weight was counted twice
+- Improve error reporting when SEILAPLAN cannot be started due to a missing SciPy library
 
 ### New Features
+- Addition to the “Max. resulting saddle force” diagram topic: Highlight supports in red where the skyline does not press against the saddle
 - Translation into Chinese, thanks to 蕭宇哲 / Bucks Valley Forestry, Taiwan
-- Changelog in English
+- Changelog in English and German
 
 ## Version 3.8.2 (August 2026)
 ### Fixes

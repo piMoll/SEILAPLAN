@@ -2,13 +2,16 @@
 
 Languages: German | [English](CHANGELOG.md)
 
-## Unreleased
+## Version 3.9.0 (Dezember 2026)
 ### Fehlerbehebung
-- Infografiken werden in Englisch statt in Deutsch angezeigt, falls die Sprache nicht erkannt wird
+- Infografiken werden neu in Englisch statt in Deutsch angezeigt, falls die Sprache nicht erkannt wird
+- Korrektur Berechnungsfehler bei der Seilzugkraft: Das Tragseilgewicht wurde bisher doppelt gezählt
+- Klarere Fehlermeldung, falls SEILAPLAN aufgrund der fehlenden Python SciPy Bibliothek nicht gestartet werden kann
 
 ### Neue Features
+- Ergänzung für das Diagramm-Thema "Max. resultierende Sattelkraft": Stützen werden rot markiert, bei denen das Tragseil nicht auf den Sattel drückt
 - Übersetzung auf Chinesisch, danke an 蕭宇哲 / Bucks Valley Forestry, Taiwan
-- Changelog in Englisch
+- Changelog in Englisch und Deutsch
 
 # Version 3.8.2 (August 2026)
 ### Fehlerbehebung

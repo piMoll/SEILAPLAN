@@ -25,69 +25,28 @@ author=Bont, Moll, Ramstein, Frutig, Heinimann, Schweier
 email=seilaplanplugin@gmail.com
 changelog=[DE]
 
-    Version 3.8.2 (August 2026)
+    Version 3.9.0 (Dezember 2026)
 
     Fehlerbehebung
-    - Der PDF-Export des Diagramms wechselt wieder automatisch von Quer- auf Hochformat wenn die Seillinie sehr steil ist
-
-    Version 3.8.1 (Juli 2026)
+    - Korrektur Berechnungsfehler bei der Seilzugkraft: Das Tragseilgewicht wurde bisher doppelt gezählt
 
     Neue Features
-    - Neues SEILAPLAN Logo
-    - Entferne Plugin Status "experimentell"
-
-    Fehlerbehebung
-    - Verberge Scrollbar im Tab "Kennwerte" und "Vogelperspektive" wenn das Bearbeitungsfenster hoch genug ist
-    - Verhindere den Wechsel auf das Zweiseil-System im Bearbeitungsfenster, wenn das Seilsystem aufwärts verläuft
-    - Bei der Seillinienberechnung ungültige Stützen-Felder von 0 Meter Länge erkennen und abfangen
-
-
-     Version 3.8.0 (Juni 2026)
-
-     Neue Features
-     - Export von Geodaten im GeoPackage-Format (*.gpkg)
-     - PDF-Export des Diagramms in den Papierformaten A4 und A3
-     - Relative Speicherung der Pfade zu Höhendaten in der SEILAPLAN-Projektdatei, sodass Projekte und Höhendaten gemeinsam verschoben und wieder geöffnet werden können
-     - Diverse Verbesserungen der Benutzeroberfläche und der Codequalität
-
-     Fehlerbehebung
-     - Karte wird korrekt auf Rasterlayer zentriert, auch wenn mehrere Raster in der Auswahlliste ausgewählt werden
-     - Höhenlinien können nun auch aus Cloud-optimierten GeoTIFF-Rastern (COG) berechnet werden
-     - Neue Versionen des SEILAPLAN-Plugins werden vom Plugin-Manager wieder erkannt und können aktualisiert werden
+    - Ergänzung für das Diagramm-Thema "Max. resultierende Sattelkraft": Stützen werden rot markiert, bei denen das Tragseil nicht auf den Sattel drückt
+    - Übersetzung auf Chinesisch, danke an 蕭宇哲 / Bucks Valley Forestry, Taiwan
 
     Vollständiger Changelog unter: https://github.com/piMoll/SEILAPLAN/blob/master/CHANGELOG.de.md
 
     ***
     [EN]
 
-    Version 3.8.2 (August 2026)
+    Version 3.9.0 (Dezember 2026)
 
     Fixes
-    - The PDF-Export automatically switches from landscape to portrait format if the cable road is very steep
+    - Fix a tensile force calculation error where the skyline weight was counted twice
 
-    Version 3.8.1 (July 2026)
-
-    New features
-    - New SEILAPLAN logo
-    - Remove "experimental" status from plugin
-
-    Fixes
-    - Hide scroll bar for tabs "Structural design" und "Bird’s eye view" if the adjustment window is high enough
-    - Prevent switching to the two-cable system in the adjustment dialog if the cable system runs uphill
-    - Detect invalid support spans of 0 meters during cable line calculations
-
-    Version 3.8.0 (June 2026)
-
-    New features
-    - Export geospatial data in GeoPackage format (*.gpkg)
-    - Export diagrams as PDF in A4 and A3 paper formats
-    - Store elevation data paths as relative paths in SEILAPLAN project files, allowing projects and elevation data to be moved and reopened together
-    - Various user interface and code quality improvements
-
-    Fixes
-    - The map is now correctly centered on raster layers, even when multiple raster layers are selected
-    - Contour lines can now also be generated from Cloud Optimized GeoTIFF (COG) rasters
-    - New SEILAPLAN plugin versions are now correctly detected by the QGIS Plugin Manager and can be updated
+    New Features
+    - Addition to the “Max. resulting saddle force” diagram topic: Highlight supports in red where the skyline does not press against the saddle
+    - Translation into Chinese, thanks to 蕭宇哲 / Bucks Valley Forestry, Taiwan
 
     Full changelog: https://github.com/piMoll/SEILAPLAN/blob/master/CHANGELOG.md
 

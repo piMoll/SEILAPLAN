@@ -352,7 +352,7 @@ def generateReportText(confHandler, result, projname):
         .format(*tuple(kraft["Sattelkraft_ausSeil"][2]))
         .rstrip(",")
         .split(","),
-        ["FU", tr("Einwirkung auf Stuetze aus Last, Gewicht Zugseil")] # ohne Tragseil
+        ["FU", tr("Einwirkung auf Stuetze aus Last, Gewicht Zugseil")]  # ohne Tragseil
         + ("{:.0f} kN," * poleCount)
         .format(*tuple(kraft["UebrigeKraft_befStuetze"]))
         .rstrip(",")
