@@ -2,7 +2,7 @@
 
 Languages: English | [Deutsch](CHANGELOG.de.md)
 
-## Version 3.9.0 (Dezember 2026)
+## Version 3.9.0 (December 2026)
 ### Fixes
 - Infographics are displayed in English instead of German if the language is not recognized
 - Fix a tensile force calculation error where the skyline weight was counted twice

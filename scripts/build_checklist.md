@@ -44,6 +44,11 @@ lrelease i18n/SeilaplanPlugin_de.ts i18n/SeilaplanPlugin_en.ts i18n/SeilaplanPlu
 
 ### 1. Do UI testing and Merge pull request
 
+### 1. Create a ZIP locally and upload to the plugin repo
+```bash
+qgis-plugin-ci -v package 3.9.0 --allow-uncommitted-changes
+```
+
 ### 1. Create release on github
 1. Create new tag with correct version x.y.z --> no "v" in the beginning!
 2. Title: Seilaplan vx.y.z

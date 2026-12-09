@@ -39,7 +39,7 @@ changelog=[DE]
     ***
     [EN]
 
-    Version 3.9.0 (Dezember 2026)
+    Version 3.9.0 (December 2026)
 
     Fixes
     - Fix a tensile force calculation error where the skyline weight was counted twice
