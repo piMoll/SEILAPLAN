@@ -44,6 +44,8 @@ lrelease i18n/SeilaplanPlugin_de.ts i18n/SeilaplanPlugin_en.ts i18n/SeilaplanPlu
 
 ### 1. Do UI testing and Merge pull request
 
+### 1. Test in QGIS 4 with docker container
+
 ### 1. Create a ZIP locally and upload to the plugin repo
 ```bash
 qgis-plugin-ci -v package 3.9.0 --allow-uncommitted-changes
