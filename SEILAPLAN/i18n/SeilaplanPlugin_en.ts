@@ -134,7 +134,7 @@
     <message>
         <location filename="../tools/outputGeo.py" line="356"/>
         <source>Neigung</source>
-        <translation>Slope</translation>
+        <translation>Inclination</translation>
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="45"/>
@@ -171,7 +171,7 @@
     <message>
         <location filename="../tools/outputReport.py" line="114"/>
         <source>Neigung []</source>
-        <translation>Slope [°]</translation>
+        <translation>Inclination [°]</translation>
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="114"/>
@@ -352,9 +352,8 @@
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="218"/>
-        <source>Einwirkung auf Stuetze aus Last, Gewicht Zug- Tragseil</source>
-        <translatorcomment>Bitte &apos;skyline&amp;mainline&apos; so lassen, hat sonst zu wenig Platz im Bericht</translatorcomment>
-        <translation>Action on support by load and weight of skyline&amp;mainline</translation>
+        <source>Einwirkung auf Stuetze aus Last, Gewicht Zugseil</source>
+        <translation>Action on support by load and weight of mainline</translation>
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="228"/>
@@ -1053,7 +1052,7 @@ loaded skyline</translation>
     <message>
         <location filename="../gui/adjustmentDialog.py" line="503"/>
         <source>Das Seilsystem wird nicht angepasst.</source>
-        <translation>The cable system won't be changed.</translation>
+        <translation>The cable system won&apos;t be changed.</translation>
     </message>
 </context>
 <context>
@@ -1690,7 +1689,7 @@ Please change the input.</translation>
     <message>
         <location filename="../tools/configHandler_params.py" line="280"/>
         <source>Fuer das Bauelement Verankerung kann der minimale Bodenabstand nicht ab 0 m eingehalten werden.</source>
-        <translation>For the anchor, the minimum ground clearance cannot be maintained starting at 0 m. Please increase the value for "Ground clearance: to be respectect after/up to...," as the current setting prevents the cable line calculation from being performed.</translation>
+        <translation>For the anchor, the minimum ground clearance cannot be maintained starting at 0 m. Please increase the value for &quot;Ground clearance: to be respectect after/up to...,&quot; as the current setting prevents the cable line calculation from being performed.</translation>
     </message>
 </context>
 <context>
@@ -1719,7 +1718,7 @@ Please change the input.</translation>
     <message>
         <location filename="../gui/poleWidget.py" line="103"/>
         <source>Neigung</source>
-        <translation>Slope</translation>
+        <translation>Inclination</translation>
     </message>
     <message>
         <location filename="../gui/poleWidget.py" line="103"/>
@@ -2470,7 +2469,8 @@ loaded (with/without a hold-down lug)</translation>
     <message>
         <location filename="../seilaplanPlugin.py" line="210"/>
         <source>Seilaplan benoetigt die Python Bibliothek scipy um Berechnungen durchzufuehren.</source>
-        <translation>Seilaplan depends on the python library scipy to execute its calculations. Please install the library manually on your system.</translation>
+        <translation>Seilaplan requires the Python library SciPy to perform calculations. If you are using the OSGeo4W installer, you can find further information in the {}.
+Alternatively, you can install the standalone version of QGIS.</translation>
     </message>
     <message>
         <location filename="../seilaplanPlugin.py" line="213"/>
@@ -2613,7 +2613,7 @@ The height data is displayed in the Swiss CRS &apos;LV95&apos; (EPSG:2056). To u
         <location filename="../gui/seilaplanPluginDialog.py" line="922"/>
         <source>Infotext</source>
         <translatorcomment>Internet</translatorcomment>
-        <translation>&lt;b>SEILAPLAN - Cable road layout planning&lt;/b>
+        <translation>&lt;b&gt;SEILAPLAN - Cable road layout planning&lt;/b&gt;
 
 Based on a digital terrain model and technical parameters between defined start and end coordinates, SEILAPLAN is calculating the optimal cable road layout. The position and the height of the supports as well as the most important parameters of the cable road are determined.
 
@@ -2954,7 +2954,8 @@ solution</translation>
     <message>
         <location filename="../tools/calcThreshold.py" line="113"/>
         <source>Es wird die maximal resultierende Sattelkraft an befahrbaren Stuetzen mit der Last auf der Stuetze berechnet.</source>
-        <translation>The maximum resulting saddle force on trafficable supports with the load positioned on the saddle is calculated.</translation>
+        <translation>The maximum resulting saddle force on trafficable supports with the load positioned on the saddle is calculated.
+Red: The vertical component is negative; the skyline is not pressed against the saddle.</translation>
     </message>
     <message>
         <location filename="../tools/calcThreshold.py" line="121"/>

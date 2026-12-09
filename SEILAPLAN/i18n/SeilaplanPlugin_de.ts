@@ -317,8 +317,8 @@
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="218"/>
-        <source>Einwirkung auf Stuetze aus Last, Gewicht Zug- Tragseil</source>
-        <translation>Einwirkung auf Stütze aus Last, Gewicht Trag- und Zugseil</translation>
+        <source>Einwirkung auf Stuetze aus Last, Gewicht Zugseil</source>
+        <translation>Einwirkung auf Stütze aus Last und Gewicht Zugseil</translation>
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="228"/>
@@ -2452,7 +2452,8 @@ Stuetze Endmast</source>
     <message>
         <location filename="../seilaplanPlugin.py" line="210"/>
         <source>Seilaplan benoetigt die Python Bibliothek scipy um Berechnungen durchzufuehren.</source>
-        <translation>Seilaplan benötigt die Python Bibliothek scipy um Berechnungen durchzuführen. Bitte installieren Sie die Bibliothek auf Ihrem System.</translation>
+        <translation>Seilaplan benötigt die Python Bibliothek SciPy, um Berechnungen durchzuführen. Falls Sie den OSGeoW4 Installer verwenden, finden sie im {} weitere Informationen. 
+Alternativ kann die Standalone Version von QGIS installieren werden.</translation>
     </message>
     <message>
         <location filename="../seilaplanPlugin.py" line="213"/>
@@ -2717,7 +2718,7 @@ Es wird diejenige Lösung gesucht, welche in erster Priorität eine minimale Anz
     <message>
         <location filename="../gui/seilaplanPluginDialog.py" line="922"/>
         <source>Infotext</source>
-        <translation>&lt;b>SEILAPLAN - Seillinien-Layoutplaner&lt;/b>
+        <translation>&lt;b&gt;SEILAPLAN - Seillinien-Layoutplaner&lt;/b&gt;
 
 SEILAPLAN berechnet auf Grund eines digitalen Höhenmodells und technischen Parametern zwischen definierten Anfangs- und Endkoordinaten das optimale Seillinienlayout. Es werden Position und Höhe der Stützen, sowie die wichtigsten Kennwerte der Seillinie bestimmt.
 
@@ -2937,7 +2938,8 @@ Es wird die maximal auftretende Seilzugkraft am Lastseil mit der Last in Feldmit
     <message>
         <location filename="../tools/calcThreshold.py" line="107"/>
         <source>Es wird die maximal resultierende Sattelkraft an befahrbaren Stuetzen mit der Last auf der Stuetze berechnet.</source>
-        <translation>Es wird die maximal resultierende Sattelkraft an befahrbaren Stützen mit der Last auf der Stütze berechnet.</translation>
+        <translation>Es wird die maximal resultierende Sattelkraft an befahrbaren Stützen mit der Last auf der Stütze berechnet.
+Rot: die vertikale Komponente ist negativ; das Tragseil wird nicht auf den Sattel gedrückt.</translation>
     </message>
     <message>
         <location filename="../tools/calcThreshold.py" line="89"/>

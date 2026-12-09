@@ -359,9 +359,9 @@
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="218"/>
-        <source>Einwirkung auf Stuetze aus Last, Gewicht Zug- Tragseil</source>
+        <source>Einwirkung auf Stuetze aus Last, Gewicht Zugseil</source>
         <translatorcomment>Impatto sul cavalletto dal carico e dal peso della fune portante e della fune traente</translatorcomment>
-        <translation>Azione dal carico e dal peso della fune portante e traente</translation>
+        <translation>Azione dal carico e dal peso della fune traente</translation>
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="228"/>
@@ -1684,7 +1684,7 @@ Si prega di adattare l&apos;input.</translation>
     <message>
         <location filename="../tools/configHandler_params.py" line="280"/>
         <source>Fuer das Bauelement Verankerung kann der minimale Bodenabstand nicht ab 0 m eingehalten werden.</source>
-        <translation>Per l'elemento «Ancoraggio» non è possibile rispettare la distanza minima dal suolo a partire da 0 m. Si prega di aumentare il valore «Altezza da terra: Da rispettare a partire da/fino...», poiché impedisce il calcolo delle linee di fune.</translation>
+        <translation>Per l&apos;elemento «Ancoraggio» non è possibile rispettare la distanza minima dal suolo a partire da 0 m. Si prega di aumentare il valore «Altezza da terra: Da rispettare a partire da/fino...», poiché impedisce il calcolo delle linee di fune.</translation>
     </message>
 </context>
 <context>
@@ -2469,7 +2469,8 @@ Stuetze Endmast</source>
     <message>
         <location filename="../seilaplanPlugin.py" line="210"/>
         <source>Seilaplan benoetigt die Python Bibliothek scipy um Berechnungen durchzufuehren.</source>
-        <translation>La biblioteca scipy non è installata. Seilaplan non può essere eseguito. Per favore installi la biblioteca mancante e riavvi QGIS.</translation>
+        <translation>Seilaplan richiede la libreria Python SciPy per eseguire i calcoli. Se si utilizza il programma di installazione OSGeo4W, è possibile trovare ulteriori informazioni nel {}. 
+In alternativa, è possibile installare la versione standalone di QGIS.</translation>
     </message>
     <message>
         <location filename="../seilaplanPlugin.py" line="213"/>
@@ -2613,7 +2614,7 @@ I dati di altetta vengono visualizzati nel SCR svizzero &apos;LV95&apos; (EPSG:2
     <message>
         <location filename="../gui/seilaplanPluginDialog.py" line="922"/>
         <source>Infotext</source>
-        <translation>&lt;b>SEILAPLAN - Pianificazione del layout di linee di gru a cavo&lt;/b>
+        <translation>&lt;b&gt;SEILAPLAN - Pianificazione del layout di linee di gru a cavo&lt;/b&gt;
 
 SEILAPLAN calcola, sulla base di un modello digitale del terreno e dei parametri tecnici tra le coordinate di partenza e di fine ben definiti, la disposizione ottimale della linea di gru a cavo. Saranno determinati la posizione e l&apos;altezza dei cavalletti intermedi come pure i parametri i più importanti della linea di gru a cavo.
 
@@ -2949,7 +2950,8 @@ attuale</translation>
     <message>
         <location filename="../tools/calcThreshold.py" line="113"/>
         <source>Es wird die maximal resultierende Sattelkraft an befahrbaren Stuetzen mit der Last auf der Stuetze berechnet.</source>
-        <translation>C&apos;è calcolato il massimo della forza risultante sulla sella ai cavalletti carrabili col carico trovandosi sulla sella.</translation>
+        <translation>C&apos;è calcolato il massimo della forza risultante sulla sella ai cavalletti carrabili col carico trovandosi sulla sella.
+Rosso: la componente verticale è negativa; la fune portante non viene premuta contro la sella.</translation>
     </message>
     <message>
         <location filename="../tools/calcThreshold.py" line="123"/>

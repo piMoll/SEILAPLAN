@@ -355,11 +355,20 @@ class ThresholdUpdater:
                 topic.createPlotMarker(angle, pole["d"], pole["z"], color)
 
         elif topic.id == "sattelkraft":
-            data = resultData["force"]["Sattelkraft_Total"][0]  # Max force on pole
+            data = resultData["force"]["Sattelkraft_Total"][
+                0
+            ]  # Max force on pole (Betrag)
+            # If vertical component is negative, mark pole red because
+            #  the cableline is not pressing on the saddle
+            vertical = resultData["force"]["Sattelkraft_Total"][1]  # mit Vorzeichen
             for poleIdx, calcVal in enumerate(data):
                 pole = self.poles.poles[self.poles.idxA + poleIdx]
                 if not np.isnan(calcVal):
-                    topic.createPlotMarker(calcVal, pole["d"], pole["z"])
+                    color = 1  # ok
+                    if vertical[poleIdx] < 0:
+                        color = 3  # rot
+                        topic.exceedsThreshold = True
+                    topic.createPlotMarker(calcVal, pole["d"], pole["z"], color)
 
         elif topic.id == "bhd":
             for i, pole in enumerate(self.poles.poles):

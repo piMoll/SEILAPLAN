@@ -38,24 +38,24 @@ except ModuleNotFoundError:
         sys.path.insert(-1, libPath)
 
 # Before continuing, we check if scipy and scipy.interpolate can be imported.
-# If not, we will not import the plugin files.
+# If not, we will not import the plugin files and report an error when starting the plugin.
+ERROR_TYPES = {"Scipy missing": 1, "Incompatible QGIS version": 2}
 ERROR = None
 try:
     import scipy
 except ModuleNotFoundError:
-    # Depending on the os or distribution, scipy isn't available
-    ERROR = 1
+    # Depending on the os or installation variant, scipy isn't available
+    ERROR = ERROR_TYPES["Scipy missing"]
 try:
     import scipy.interpolate
 except ImportError:
     # On QGIS Version 3.10.9 and 3.14.15 there is a bug that prevents
     #  importing scipy.interpolate.
-    ERROR = 1 if ERROR == 1 else 2
+    ERROR = ERROR_TYPES["Incompatible QGIS version"] if ERROR is None else ERROR
 
 if not ERROR:
     # Import seilaplan plugin entry point
     from SEILAPLAN.seilaplan_run import SeilaplanRun
-    from SEILAPLAN.utils.plugin_utils import getAbsoluteIconPath
 
 
 class SeilaplanPlugin:
@@ -74,7 +74,7 @@ class SeilaplanPlugin:
             PLUGIN_DIR, "i18n", "SeilaplanPlugin_{}.qm".format(qgisLocale)
         )
 
-        if qgisLocale in ["de", "en", "fr", "it"] and os.path.exists(localePath):
+        if qgisLocale in ["de", "en", "fr", "it", "zh"] and os.path.exists(localePath):
             useLocale = localePath
 
         self.translator = QTranslator()
@@ -90,7 +90,8 @@ class SeilaplanPlugin:
 
     def initGui(self):
         """Create the menu entries and toolbar icons inside the QGIS GUI."""
-        icon = QIcon(getAbsoluteIconPath("icon_app.png"))
+        iconPath = os.path.join(PLUGIN_DIR, "gui", "icons", "icon_app.png")
+        icon = QIcon(str(iconPath))
         self.action = QAction(icon, self.tr("SEILAPLAN"), self.iface.mainWindow())
         self.action.triggered.connect(self.run)
         self.action.setEnabled(True)
@@ -120,13 +121,20 @@ class SeilaplanPlugin:
             msgBox.show()
             msgBox.exec()
 
-        if ERROR == 1:
+        if ERROR == ERROR_TYPES["Scipy missing"]:
             barTitle = self.tr("SEILAPLAN Fehler")
             shortMessage = self.tr("Bibliothek scipy nicht vorhanden.")
-            longMessage = self.tr(
-                "Seilaplan benoetigt die Python Bibliothek scipy um Berechnungen durchzufuehren."
+            longMessage = (
+                self.tr(
+                    "Seilaplan benoetigt die Python Bibliothek scipy um Berechnungen durchzufuehren."
+                )
+                .format(
+                    '<a href="https://trac.osgeo.org/osgeo4w/wiki/FAQ#HowdoIinstallapackagenotavailablethroughExpress">OSGeo4W FAQ</a>'
+                )
+                .replace("\n", "<br/>")
             )
-        else:  # ERROR == 2
+
+        elif ERROR == ERROR_TYPES["Incompatible QGIS version"]:
             barTitle = self.tr("SEILAPLAN Fehler")
             shortMessage = self.tr("Fehlerhafte QGIS Version.")
             longMessage = self.tr(
