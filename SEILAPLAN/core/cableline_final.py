@@ -21,10 +21,6 @@ def xfrange(start, stop, step):
         yield start
         start += step
 
-# neu LB 7.12.2026: Funktion gibt Vorzeichen bei der Ausgabe für die resultierende Sattelkraefte an
-#def signedResultant(forceArray):
-#    """Resultierende mit Vorzeichen der Vertikalkomponente (negativ = Seil hebt ab)."""
-#    return np.where(forceArray[1] < 0, -forceArray[0], forceArray[0])
 
 def preciseCable(IS, poles, STA):
     """Berechnet die exakte Seilmechanik für ein vorgegebenes Seilsystem:
@@ -367,9 +363,10 @@ def preciseCable(IS, poles, STA):
     kraft["Sattelkraft_ausSeil"] = np.array([(Vi**2 + Hi**2) ** 0.5, Vi, Hi])
 
     # Tragseilkraft
+    # --- Not used anymore
     # Ueberlange Lastlänge gegenüber dem Sehnenzug (Leerfeld):
-    Gew_Seil = (c + delta_s) * qT
-    KraftTragseil = np.append(Gew_Seil, 0) / 2 + np.append(0, Gew_Seil) / 2
+    # Gew_Seil = (c + delta_s) * qT
+    # KraftTragseil = np.append(Gew_Seil, 0) / 2 + np.append(0, Gew_Seil) / 2
 
     # Zugseilkraft
     c_cum = np.append(0, np.cumsum(c))
@@ -377,12 +374,16 @@ def preciseCable(IS, poles, STA):
     Gew_Seil_re = (c_cum[-1] - c_cum) * IS["qz2"]
     KraftZugseil = (Gew_Seil_li + Gew_Seil_re) / 2
 
-    sattelkrTotV = Vi + IS["Q"] + KraftZugseil # sattelkrTotV = Vi + IS["Q"] + KraftZugseil + KraftTragseil # ed LB 7.12.2026, Vorher wurde Tragseil doppelt gezählt
+    sattelkrTotV = (
+        Vi + IS["Q"] + KraftZugseil
+    )  # sattelkrTotV = Vi + IS["Q"] + KraftZugseil + KraftTragseil # ed LB 7.12.2026, Vorher wurde Tragseil doppelt gezählt
     kraft["Sattelkraft_Total"] = np.array(
         [(sattelkrTotV**2 + Hi**2) ** 0.5, sattelkrTotV, Hi]
     )
 
-    kraft["UebrigeKraft_befStuetze"] = IS["Q"] + KraftZugseil # kraft["UebrigeKraft_befStuetze"] = IS["Q"] + KraftZugseil + KraftTragseil # ed LB 7.12.2026,, Vorher wurde Tragseil doppelt gezählt
+    kraft["UebrigeKraft_befStuetze"] = (
+        IS["Q"] + KraftZugseil
+    )  # kraft["UebrigeKraft_befStuetze"] = IS["Q"] + KraftZugseil + KraftTragseil # ed LB 7.12.2026,, Vorher wurde Tragseil doppelt gezählt
 
     # Sattelkraft für nicht befahrbare Stuetzen
     ###########################################

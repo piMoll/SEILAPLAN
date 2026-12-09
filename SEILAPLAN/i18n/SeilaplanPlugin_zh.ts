@@ -939,8 +939,9 @@ mit ohne Niederhaltelasche</source>
         <translation>迴控索自重</translation>
     </message>
     <message>
-        <source>Einwirkung auf Stuetze aus Last, Gewicht Zug- Tragseil</source>
+        <source>Einwirkung auf Stuetze aus Last, Gewicht Zugseil</source>
         <translation>荷重和架空索與主索重量對木柱的影響</translation>
+        <translatorcomment>Needs to be updated, sentence has changed since first translation</translatorcomment>
     </message>
     <message>
         <source>Gesamtlast</source>
@@ -1745,7 +1746,8 @@ Seilaplan 僅可以處理專案CRS下的地形資料。</translation>
     </message>
     <message>
         <source>Es wird die maximal resultierende Sattelkraft an befahrbaren Stuetzen mit der Last auf der Stuetze berechnet.</source>
-        <translation>在荷重經過鞍座上時計算可通行木柱鞍座的最大受力。</translation>
+        <translation>在荷重經過鞍座上時計算可通行木柱鞍座的最大受力。
+Red: The vertical component is negative; the skyline is not pressed against the saddle.</translation>
     </message>
     <message>
         <source>Bei Knickwinkeln unter _threshold_1_ besteht die Gefahr, dass das Tragseil beim Sattel abhebt (rot). Bei Knickwinkeln zwischen _threshold_1_ und _threshold_2_ muss das Tragseil mittels Niederhaltelasche gesichert werden (orange).</source>
@@ -2236,6 +2238,7 @@ _threshold_1_°與_threshold_2_°之間的角度，架空索必須以壓緊夾�
     <message>
         <source>Seilaplan benoetigt die Python Bibliothek scipy um Berechnungen durchzufuehren.</source>
         <translation>Seilaplan 依賴Python 函式庫 SciPy 執行它的計算。請手動安裝函式庫在您的系統上。</translation>
+        <translatorcomment>Needs to be updated, sentence has changed since first translation</translatorcomment>
     </message>
     <message>
         <source>Weitere Informationen</source>

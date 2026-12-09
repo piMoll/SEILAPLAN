@@ -317,8 +317,8 @@
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="218"/>
-        <source>Einwirkung auf Stuetze aus Last, Gewicht Zug- Tragseil</source>
-        <translation>Einwirkung auf Stütze aus Last, Gewicht Trag- und Zugseil</translation>
+        <source>Einwirkung auf Stuetze aus Last, Gewicht Zugseil</source>
+        <translation>Einwirkung auf Stütze aus Last und Gewicht Zugseil</translation>
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="228"/>
@@ -2938,7 +2938,8 @@ Es wird die maximal auftretende Seilzugkraft am Lastseil mit der Last in Feldmit
     <message>
         <location filename="../tools/calcThreshold.py" line="107"/>
         <source>Es wird die maximal resultierende Sattelkraft an befahrbaren Stuetzen mit der Last auf der Stuetze berechnet.</source>
-        <translation>Es wird die maximal resultierende Sattelkraft an befahrbaren Stützen mit der Last auf der Stütze berechnet.</translation>
+        <translation>Es wird die maximal resultierende Sattelkraft an befahrbaren Stützen mit der Last auf der Stütze berechnet.
+Rot: die vertikale Komponente ist negativ; das Tragseil wird nicht auf den Sattel gedrückt.</translation>
     </message>
     <message>
         <location filename="../tools/calcThreshold.py" line="89"/>

@@ -352,9 +352,8 @@
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="218"/>
-        <source>Einwirkung auf Stuetze aus Last, Gewicht Zug- Tragseil</source>
-        <translatorcomment>Bitte &apos;skyline&amp;mainline&apos; so lassen, hat sonst zu wenig Platz im Bericht</translatorcomment>
-        <translation>Action on support by load and weight of skyline&amp;mainline</translation>
+        <source>Einwirkung auf Stuetze aus Last, Gewicht Zugseil</source>
+        <translation>Action on support by load and weight of mainline</translation>
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="228"/>
@@ -2955,7 +2954,8 @@ solution</translation>
     <message>
         <location filename="../tools/calcThreshold.py" line="113"/>
         <source>Es wird die maximal resultierende Sattelkraft an befahrbaren Stuetzen mit der Last auf der Stuetze berechnet.</source>
-        <translation>The maximum resulting saddle force on trafficable supports with the load positioned on the saddle is calculated.</translation>
+        <translation>The maximum resulting saddle force on trafficable supports with the load positioned on the saddle is calculated.
+Red: The vertical component is negative; the skyline is not pressed against the saddle.</translation>
     </message>
     <message>
         <location filename="../tools/calcThreshold.py" line="121"/>

@@ -146,7 +146,6 @@ class ThresholdUpdater:
                 "title": self.tr("Max. resultierende Sattelkraft"),
                 "message": self.tr(
                     "Es wird die maximal resultierende Sattelkraft an befahrbaren Stuetzen mit der Last auf der Stuetze berechnet."
-                    "Rot: die vertikale Komponente ist negativ, das Tragseil wird nicht auf den Sattel gedrueckt."
                 ),
             },
         )
@@ -356,15 +355,14 @@ class ThresholdUpdater:
                 topic.createPlotMarker(angle, pole["d"], pole["z"], color)
 
         elif topic.id == "sattelkraft":
-            # data = signedResultant(resultData["force"]["Sattelkraft_Total"]) # data = resultData["force"]["Sattelkraft_Total"][0]  # Max force on pole, ed LB. 7.12.2026
-            # ed LB 7.12.2026: Betrag anzeigen, rot markieren wenn die vertikale
-            # Komponente negativ ist (Tragseil wird nicht auf den Sattel gedrueckt)
-            data = resultData["force"]["Sattelkraft_Total"][0]  # Max force on pole (Betrag)
+            data = resultData["force"]["Sattelkraft_Total"][
+                0
+            ]  # Max force on pole (Betrag)
+            # If vertical component is negative, mark pole red because
+            #  the cableline is not pressing on the saddle
             vertical = resultData["force"]["Sattelkraft_Total"][1]  # mit Vorzeichen
             for poleIdx, calcVal in enumerate(data):
                 pole = self.poles.poles[self.poles.idxA + poleIdx]
-                # if not np.isnan(calcVal):
-                #    topic.createPlotMarker(calcVal, pole["d"], pole["z"])
                 if not np.isnan(calcVal):
                     color = 1  # ok
                     if vertical[poleIdx] < 0:

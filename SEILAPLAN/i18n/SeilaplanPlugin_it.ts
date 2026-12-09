@@ -359,9 +359,9 @@
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="218"/>
-        <source>Einwirkung auf Stuetze aus Last, Gewicht Zug- Tragseil</source>
+        <source>Einwirkung auf Stuetze aus Last, Gewicht Zugseil</source>
         <translatorcomment>Impatto sul cavalletto dal carico e dal peso della fune portante e della fune traente</translatorcomment>
-        <translation>Azione dal carico e dal peso della fune portante e traente</translation>
+        <translation>Azione dal carico e dal peso della fune traente</translation>
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="228"/>
@@ -2950,7 +2950,8 @@ attuale</translation>
     <message>
         <location filename="../tools/calcThreshold.py" line="113"/>
         <source>Es wird die maximal resultierende Sattelkraft an befahrbaren Stuetzen mit der Last auf der Stuetze berechnet.</source>
-        <translation>C&apos;è calcolato il massimo della forza risultante sulla sella ai cavalletti carrabili col carico trovandosi sulla sella.</translation>
+        <translation>C&apos;è calcolato il massimo della forza risultante sulla sella ai cavalletti carrabili col carico trovandosi sulla sella.
+Rosso: la componente verticale è negativa; la fune portante non viene premuta contro la sella.</translation>
     </message>
     <message>
         <location filename="../tools/calcThreshold.py" line="123"/>

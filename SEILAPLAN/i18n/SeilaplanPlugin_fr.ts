@@ -353,9 +353,9 @@
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="218"/>
-        <source>Einwirkung auf Stuetze aus Last, Gewicht Zug- Tragseil</source>
+        <source>Einwirkung auf Stuetze aus Last, Gewicht Zugseil</source>
         <translatorcomment>Impact sur le support par la charge et le poids du câble porteur et du câble tracteur</translatorcomment>
-        <translation>Action par la charge et le poids du câble porteur et tracteur</translation>
+        <translation>Action par la charge et le poids du câble tracteur</translation>
     </message>
     <message>
         <location filename="../tools/outputReport.py" line="228"/>
@@ -2966,7 +2966,8 @@ actuelle</translation>
     <message>
         <location filename="../tools/calcThreshold.py" line="113"/>
         <source>Es wird die maximal resultierende Sattelkraft an befahrbaren Stuetzen mit der Last auf der Stuetze berechnet.</source>
-        <translation>Il est calculé le maximum de la force résultante sur l&apos;étrier aux supports praticables avec la charge se trouvant sur l&apos;étrier.</translation>
+        <translation>Il est calculé le maximum de la force résultante sur l&apos;étrier aux supports praticables avec la charge se trouvant sur l&apos;étrier.
+Rouge : la composante verticale est négative ; le câble porteur n'est pas poussé contre l&apos;étrier.</translation>
     </message>
     <message>
         <location filename="../tools/calcThreshold.py" line="121"/>
